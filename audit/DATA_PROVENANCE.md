@@ -26,7 +26,7 @@ Internal IDs `gold_000` to `gold_081` follow source order, which is ascending do
 | Note text | Identical to `gold_v1` | Confirmed by test |
 | Changes | 27 mentions added, 3 removed, 1 located, 1 corrected, per `data_manifests/gold_v2_change_log.csv` | Confirmed by test |
 | Mentions | 252, each marked as source annotation (225) or added in review (27) | Confirmed |
-| Reviewers | Project owner, an external AI assistant, Claude Code. No independent second annotator | Reported |
+| Reviewers | Project owner and an external AI assistant. No independent second annotator | Reported |
 | Folds | Same membership as `gold_v1`. `gold_v1` fold files are in `splits/gold_v1/` | Confirmed by test |
 
 ## NLP-FBK/synthetic-crf-train, Italian split
